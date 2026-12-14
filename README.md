@@ -28,7 +28,7 @@ C++ coursework and exercises from SAE Institute Hamburg.
 
 ## Skills
 
-**Languages:** Python · C++ · Rust · SQL  · C#(.NET)
+**Languages:** Python · C++ · Rust · SQL  · C#(.NET) 
 **Tools:** FastAPI · Pandas · Scikit-learn · Streamlit · Docker · PostgreSQL · GitHub Actions · Arduino · Raspberry Pi  
 **Currently learning:** Rust · Embedded systems · Energy trading systems
 

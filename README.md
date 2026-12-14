@@ -28,9 +28,16 @@ C++ coursework and exercises from SAE Institute Hamburg.
 
 ## Skills
 
-**Languages:** Python · C++ · Rust · SQL  · C#(.NET) 
-**Tools:** FastAPI · Pandas · Scikit-learn · Streamlit · Docker · PostgreSQL · GitHub Actions · Arduino · Raspberry Pi  
-**Currently learning:** Rust · Embedded systems · Energy trading systems
+**Languages:** Python · C++ · Rust · C# (.NET) · SQL  
+**Backend & APIs:** FastAPI · REST · SQLAlchemy · PostgreSQL · SQLite · JWT auth  
+**Data & ML:** Pandas · Scikit-learn (anomaly detection) · Streamlit · ETL pipelines  
+**Desktop & GUI:** WPF (MVVM) · Entity Framework Core · egui/eframe (Rust)  
+**Embedded & IoT:** Raspberry Pi · Arduino · Linux · systemd · serial communication  
+**DevOps:** Git · Docker · Docker Compose · GitHub Actions (CI/CD)  
+**Energy domain:** Renewable energy systems · grid fees & site assessment for EV charging · energy data analysis  
+**Spoken languages:** Thai (native) · English · German (B2)  
+
+**Currently learning:** C# / .NET & WPF · Azure · Energy trading systems
 
 ---
 

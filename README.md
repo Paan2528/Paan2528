@@ -1,37 +1,37 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=F4C430&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Janjira+Yatoum+%F0%9F%91%8B;Software+Engineering+Student+%40+SAE+Hamburg;Energy+Data+%C2%B7+Python+%C2%B7+C%23+%C2%B7+Rust;Building+software+for+clean+energy+%E2%9A%A1" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=900&color=F4C430&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Janjira+Yatoum+%F0%9F%91%8B;Software+Engineering+Student+%40+SAE+Hamburg;Working+Student+in+Energy+Data;Learning+to+build+software+for+the+energy+transition+%F0%9F%8C%B1" alt="Typing intro" />
 
-**Renewable Energy Engineer turned Software Developer**  
-I build data tools and monitoring systems, mostly in Python and mostly around energy.
+**Software Engineering student with a background in Renewable Energy**  
+I connect energy know-how with software: learning by building data tools and monitoring projects, mostly in Python.
 
 ![Hamburg](https://img.shields.io/badge/📍_Hamburg,_Germany-1B1F24?style=flat-square)
 ![Hoyer](https://img.shields.io/badge/⚡_Working_Student_@_Hoyer_e--Concept-2E8B57?style=flat-square)
-![SAE](https://img.shields.io/badge/🎓_B.Sc._Software_Engineering-F4C430?style=flat-square&labelColor=1B1F24)
+![SAE](https://img.shields.io/badge/🎓_Student_·_SAE_Hamburg_(2026–2028)-F4C430?style=flat-square&labelColor=1B1F24)
 
 </div>
 
 ---
 
-## ⚡ What I bring
+## 👩‍🎓 About me
 
-| 🔋 Energy background | 💻 Software skills | 🌍 Working style |
-|---|---|---|
-| B.Sc. Renewable Energy Technology (Maejo University) | Backend APIs, data pipelines, dashboards | Thai (native) · English · German (B2) |
-| Thesis on PEM hydrogen fuel cell systems | Desktop apps (WPF / MVVM) & embedded systems | Structured, precise, reliable |
-| Innovation Award for a biogas project | Python · C# · C++ · Rust · SQL | Agile / team projects |
-| Research presented at Eco Materials 2017 & STISWB 2018 | CI/CD with Docker & GitHub Actions | Energy + software in one person |
+- 🎓 **Currently studying** B.Sc. Software Engineering at SAE Institute Hamburg (fast-track, 2026–2028, validated by University of Hertfordshire)
+- 🔋 **Previous degree:** B.Sc. Renewable Energy Technology, Maejo University (Thailand): research on PEM fuel cells and biogas, Innovation Award for a biogas project, presented at Eco Materials 2017 & STISWB 2018
+- 💡 **Interested in** Energy AI, data analysis and software that moves the energy transition forward in practice
+- 🌍 **Languages:** Thai (native) · English · German (B2)
 
 ---
 
 ## 💼 Experience
 
-**Working Student – Hoyer e-Concept GmbH** · *since Oct 2026*  
-- Building data models for **EV charging site assessment**: grid fees per site and scouting of nearby renewable plants
-- Python for **Energy AI & trading systems**, working in English and German
+**Working Student – Energy AI & Trading Systems · Hoyer e-Concept GmbH** · *since Oct 2026*  
+Data-driven analyses for truck charging infrastructure:
+- Site analyses using data from the German Market Master Data Register (MaStR): wind, PV, storage
+- Automated queries of grid fees and electricity price components via REST APIs
+- Data preparation, validation and presentation for management
 
 **Research Lab – Renewable Energy, Maejo University (Thailand)**  
-- Research on energy systems, PEM fuel cells and biogas
+- Research on energy systems, PEM hydrogen fuel cells and biogas
 
 ---
 
@@ -45,7 +45,8 @@ I build data tools and monitoring systems, mostly in Python and mostly around en
 | Area | Tools |
 |---|---|
 | **Backend & APIs** | FastAPI · REST · SQLAlchemy · PostgreSQL · SQLite · JWT auth |
-| **Data & ML** | Pandas · Scikit-learn (anomaly detection) · Streamlit · ETL pipelines |
+| **Data & ML** | Pandas · Scikit-learn (anomaly detection) · Streamlit · ETL pipelines · Power Query |
+| **Energy data** | Energy system analysis · MaStR data · grid fees & price components · data modeling & validation |
 | **Desktop & GUI** | WPF (MVVM) · Entity Framework Core · egui/eframe (Rust) |
 | **Embedded & IoT** | Raspberry Pi · Arduino · Linux · systemd · serial communication |
 | **DevOps** | Git · Docker · Docker Compose · GitHub Actions (CI/CD) |
@@ -81,7 +82,7 @@ I build data tools and monitoring systems, mostly in Python and mostly around en
 
 <div align="center">
 
-> *"Building software for a cleaner energy future."* ⚡🌱
+> *"Still learning, always building: software for a cleaner energy future."* ⚡🌱
 
 [![GitHub](https://img.shields.io/badge/GitHub-Paan2528-1B1F24?style=for-the-badge&logo=github)](https://github.com/Paan2528)
 ![Profile views](https://komarev.com/ghpvc/?username=Paan2528&style=for-the-badge&color=2E8B57&label=Profile+views)
